@@ -10,7 +10,7 @@ import Popular from "./pages/Popular";
 import TopRated from "./pages/TopRated";
 import Upcoming from "./pages/Upcoming";
 
-import Navbar from "./componets/NavBar";
+import Navbar from "./componets/Navbar";
 
 function Layout() {
   return (
