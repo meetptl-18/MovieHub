@@ -5,15 +5,9 @@ function Navbar() {
   const navigate = useNavigate();
   const [input, setInput] = useState("");
 
-  const isLoggedIn = localStorage.getItem("isLoggedIn") === "true";
-
-  const handleLogout = () => {
-    localStorage.removeItem("isLoggedIn");
-    navigate("/login");
-  };
-
   const handleSearch = () => {
     if (!input.trim()) return;
+
     navigate(`/search/${input}`);
     setInput("");
   };
@@ -83,15 +77,6 @@ function Navbar() {
         >
           Search
         </button>
-
-        {isLoggedIn && (
-          <button
-            onClick={handleLogout}
-            className="bg-red-600 px-4 py-2 rounded-lg hover:bg-red-700"
-          >
-            Logout
-          </button>
-        )}
       </div>
     </nav>
   );
